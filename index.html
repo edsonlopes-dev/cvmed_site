@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Equipamento de laboratório em Cabo Verde | CVMED</title>
+<meta name="description" content="CVMED: equipamento, instalação, formação e assistência técnica para laboratórios clínicos e hospitalares em Cabo Verde, em todas as ilhas. Peçam uma proposta.">
+<link rel="canonical" href="https://cvmed.cv/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Equipamento de laboratório em Cabo Verde | CVMED">
+<meta property="og:description" content="CVMED: equipamento, instalação, formação e assistência técnica para laboratórios clínicos e hospitalares em Cabo Verde, em todas as ilhas. Peçam uma proposta.">
+<meta property="og:url" content="https://cvmed.cv/">
+<meta property="og:locale" content="pt_PT">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"CVMED","url":"https://cvmed.cv/","email":"geral@cvmed.cv","telephone":"+238 957 43 94","description":"CVMED: equipamento, instalação, formação e assistência técnica para laboratórios clínicos e hospitalares em Cabo Verde, em todas as ilhas. Peçam uma proposta.","areaServed":{"@type":"Country","name":"Cabo Verde"}}
+</script>
+<script>try{if(localStorage.getItem("cvmed-tema")==="escuro")document.documentElement.classList.add("tema-escuro")}catch(e){}
+try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("roda-on")}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout: banda escura de abertura com o mapa de rotas entre as nove ilhas; o resto é claro e clínico, com uma linha verde a marcar o ciclo de vida do equipamento. */
+:root{
+  --azul:#00aaec; --verde:#38a15d; --lima:#87c340; --verde-vivo:#38af48;
+  --bg:#f4f9fa; --surface:#ffffff; --ink:#0b2530; --muted:#45606b; --line:#d2e1e6;
+  --link:#00729e; --tint:#e6f5fb;
+  --band:#e8f5fa; --band-ink:#0b2530; --band-muted:#45606b; --band-line:#c6dce4;
+  --eyebrow-hero:#2a7d46; --azul-texto:#007fb5;
+  --on-azul:#03202b; --on-verde:#04210f;
+  --nota-bg:#fff8e1; --nota-line:#b8901a; --nota-ink:#5a4705;
+  color-scheme:light;
+  --font-display:"TT Interphases","Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"TT Interphases","Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --r:12px;
+}
+/* Modo claro é o padrão. O modo escuro só se aplica quando o visitante o escolhe no botão. */
+:root.tema-escuro{
+  --bg:#071920; --surface:#0e242c; --ink:#e3eff2; --muted:#9db7c0; --line:#1f3d48;
+  --link:#5ccbf6; --tint:#0c2e3b;
+  --band:#03121a; --band-ink:#eaf4f7; --band-muted:#a8c2cb; --band-line:#1f3d48;
+  --eyebrow-hero:#87c340; --azul-texto:#33bdf2;
+  --nota-bg:#2a2207; --nota-line:#c9a227; --nota-ink:#f0dc94;
+  color-scheme:dark;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-display);line-height:1.12;text-wrap:balance;margin:0;letter-spacing:-.015em}
+h2{font-size:clamp(1.75rem,1.2rem + 2vw,2.6rem);font-weight:800}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--azul);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:1160px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px;top:0;background:var(--azul);color:var(--on-azul);padding:10px 16px;z-index:50}
+.skip:focus{left:16px;top:16px}
+.eyebrow{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.section{padding-block:clamp(64px,8vw,112px)}
+.section + .section{border-top:1px solid var(--line)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:62ch}
+.stack{display:flex;flex-direction:column;gap:20px}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:999px;font-family:var(--font-display);font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
+.btn-primary{background:var(--azul);color:var(--on-azul)}
+.btn-primary:hover{background:#33bdf2}
+.btn-ghost{border-color:var(--band-line);color:var(--band-ink);background:transparent}
+.btn-ghost:hover{border-color:var(--band-muted)}
+.btn:active{transform:translateY(1px)}
+
+/* Abertura */
+.hero{background:var(--band);color:var(--band-ink)}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:20px;flex-wrap:wrap}
+.logo{font-family:var(--font-display);font-weight:800;font-size:1.5rem;letter-spacing:.02em;color:var(--band-ink);text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.logo-mark{width:30px;height:30px;border-radius:8px;background:conic-gradient(from 210deg,var(--azul),var(--verde-vivo),var(--lima),var(--azul));display:grid;place-items:center}
+.logo-mark::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--band)}
+.nav{display:flex;gap:6px 22px;flex-wrap:wrap;align-items:center}
+.nav a{color:var(--band-muted);text-decoration:none;font-weight:500;font-size:.95rem;padding-block:10px}
+.nav a:hover{color:var(--band-ink)}
+.nav .btn{min-height:44px;padding:8px 18px;font-size:.92rem;color:var(--on-azul)}
+@media (max-width:760px){.nav a:not(.btn){display:none}}
+
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;padding-block:clamp(40px,6vw,88px) clamp(56px,7vw,104px)}
+@media (max-width:880px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+.hero .eyebrow{color:var(--eyebrow-hero)}
+.hero{border-bottom:1px solid var(--band-line)}
+.tema{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--band-line);background:transparent;color:var(--band-ink);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.tema:hover{border-color:var(--band-muted)}
+.tema svg{width:18px;height:18px}
+
+/* Clientes */
+.clientes{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.cliente{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 18px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;min-width:0}
+/* Os logótipos são quadrados e com fundo branco: o quadro branco mantém-nos legíveis também no modo escuro. */
+.cliente img{width:100%;max-width:140px;height:auto;aspect-ratio:1;object-fit:contain;display:block;background:#fff;border-radius:8px}
+.cliente .nome{font-weight:600;font-size:.95rem;line-height:1.35;overflow-wrap:anywhere}
+.hero h1{font-size:clamp(2.1rem,1.3rem + 3vw,3.4rem);font-weight:800;margin-block:18px 22px;letter-spacing:-.025em}
+/* Ilha a rodar: todas as frases ocupam a mesma célula da grelha, por isso a altura não salta quando a palavra muda.
+   O texto real do H1 é "em todas as ilhas."; os nomes das ilhas são só visuais (aria-hidden). */
+.roda{display:grid;color:var(--azul-texto);overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+.roda>span{grid-area:1/1;opacity:0;transform:translateY(.25em);transition:opacity .35s ease,transform .35s ease}
+.roda>span.saiu{transform:translateY(-.25em)}
+.roda-on .roda>.ativa,html:not(.roda-on) .roda>.final{opacity:1;transform:none}
+.hero .lead{color:var(--band-muted);font-size:1.18rem}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.marcas{margin-top:28px;font-size:.92rem;color:var(--band-muted);display:flex;gap:8px 18px;flex-wrap:wrap}
+.marcas b{color:var(--band-ink);font-weight:600}
+
+.mapa{margin:0}
+.mapa svg{width:100%;height:auto;display:block;max-width:100%}
+.mapa figcaption{font-family:var(--font-mono);font-size:.8rem;color:var(--band-muted);margin-top:12px;border-top:1px solid var(--band-line);padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px 16px;flex-wrap:wrap}
+.pausa{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--band-line);background:transparent;color:var(--band-ink);font:inherit;cursor:pointer;flex:none}
+.pausa:hover{border-color:var(--band-muted)}
+.pausa[hidden]{display:none}
+/* Durante a volta pelas ilhas: as ilhas ainda não visitadas ficam esbatidas, a atual cresce e brilha, e no fim acendem todas. */
+.ilha,.ilha-nome{transition:opacity .4s ease,transform .4s ease,filter .4s ease}
+.ilha{transform-box:fill-box;transform-origin:center}
+.roda-on .mapa .ilha:not(.acesa){opacity:.3}
+.roda-on .mapa .ilha-nome:not(.acesa){opacity:.45}
+.ilha.atual{transform:scale(1.45);filter:drop-shadow(0 0 6px var(--azul))}
+.ilha-nome.atual{fill:var(--azul-texto);font-weight:500}
+.mapa.completo .ilha{animation:acende .9s ease 1}
+@keyframes acende{50%{transform:scale(1.3)}}
+.rota{fill:none;stroke:var(--azul);stroke-width:1.6;stroke-dasharray:5 7;opacity:.85;animation:flui 18s linear infinite}
+@keyframes flui{to{stroke-dashoffset:-240}}
+.ilha{fill:var(--verde-vivo);stroke:var(--band);stroke-width:3}
+.ilha.grande{fill:var(--lima)}
+.ilha-nome{font-family:var(--font-mono);font-size:12px;fill:var(--band-ink)}
+.grelha{stroke:var(--band-line);stroke-width:1}
+.grelha-txt{font-family:var(--font-mono);font-size:10px;fill:var(--band-muted)}
+.grupo-txt{font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;fill:var(--band-muted)}
+@media (prefers-reduced-motion:reduce){.rota{animation:none}}
+
+/* Problema */
+.dois{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+@media (max-width:880px){.dois{grid-template-columns:minmax(0,1fr)}}
+.paragem{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.paragem .eyebrow{margin-bottom:18px;display:block}
+.paragem ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0;counter-reset:p}
+.paragem li{counter-increment:p;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;padding-bottom:18px;position:relative}
+.paragem li:last-child{padding-bottom:0}
+.paragem li::before{content:counter(p);width:34px;height:34px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-family:var(--font-mono);font-size:.85rem;color:var(--muted);background:var(--bg)}
+.paragem li:not(:last-child)::after{content:"";position:absolute;left:16.5px;top:36px;bottom:2px;border-left:1.5px dashed var(--line)}
+.paragem li:last-child::before{border-color:var(--ink);color:var(--ink)}
+
+/* Ciclo */
+.ciclo-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:end;margin-bottom:56px}
+@media (max-width:880px){.ciclo-head{grid-template-columns:minmax(0,1fr)}}
+.ciclo{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;position:relative}
+.ciclo::before{content:"";position:absolute;left:0;right:0;top:9px;height:3px;background:linear-gradient(90deg,var(--azul),var(--verde-vivo) 55%,var(--lima));border-radius:3px}
+.ciclo li{position:relative;padding-top:40px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.ciclo li::before{content:"";position:absolute;top:0;left:0;width:21px;height:21px;border-radius:50%;background:var(--bg);border:3px solid var(--verde)}
+.ciclo .passo{font-family:var(--font-mono);font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.ciclo p{color:var(--muted);font-size:.98rem}
+@media (max-width:880px){
+  .ciclo{grid-template-columns:minmax(0,1fr);gap:30px}
+  .ciclo::before{left:9px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--azul),var(--verde-vivo) 55%,var(--lima))}
+  .ciclo li{padding-top:0;padding-left:44px}
+}
+
+/* Equipamentos e provas */
+/* 4 fichas: 4 colunas no computador, 2×2 em ecrãs médios, 1 coluna no telemóvel (nunca fica uma ficha sozinha numa linha). */
+.equip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:48px}
+@media (max-width:1080px){.equip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.equip{grid-template-columns:minmax(0,1fr)}}
+.ficha{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:14px}
+.ficha dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin:0;font-size:.92rem}
+.ficha dt{font-family:var(--font-mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-top:3px}
+.ficha dd{margin:0}
+.ficha p{color:var(--muted)}
+.equip-acoes{display:flex;justify-content:center;margin-top:32px}
+.equip-acoes svg{width:20px;height:20px}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-family:var(--font-mono);font-size:.75rem;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink)}
+.notas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+@media (max-width:880px){.notas{grid-template-columns:minmax(0,1fr)}}
+.nota{border:1.5px dashed var(--nota-line);background:var(--nota-bg);color:var(--nota-ink);border-radius:var(--r);padding:16px 18px;font-size:.9rem}
+.nota strong{font-family:var(--font-mono);font-size:.74rem;letter-spacing:.06em;display:block;margin-bottom:4px}
+
+/* Oferta */
+.inclui{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-direction:column}
+.inclui li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;padding-block:14px;border-bottom:1px solid var(--line);align-items:start}
+.inclui li:first-child{border-top:1px solid var(--line)}
+.inclui svg{width:22px;height:22px;margin-top:3px;color:var(--verde)}
+.condicoes{margin-top:18px;font-size:.92rem;color:var(--muted)}
+.conversa{background:var(--tint);border-radius:var(--r);padding:clamp(28px,4vw,40px);display:flex;flex-direction:column;gap:18px;align-self:stretch;justify-content:center}
+.conversa h3{font-size:1.5rem}
+.conversa p{color:var(--muted)}
+.conversa .btn{align-self:flex-start}
+
+/* FAQ */
+.faq{max-width:820px}
+.faq h2{margin-bottom:32px}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;min-height:56px;padding-block:16px;font-family:var(--font-display);font-weight:700;font-size:1.08rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--font-mono);font-weight:400;font-size:1.4rem;color:var(--link);flex:none}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:20px;color:var(--muted);max-width:66ch}
+
+/* Contacto */
+.contacto{background:var(--surface)}
+.contacto-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,5vw,72px)}
+@media (max-width:880px){.contacto-grid{grid-template-columns:minmax(0,1fr)}}
+.canais{display:flex;flex-direction:column;gap:14px;margin-top:8px}
+.canal{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:.98rem}
+.canal span{font-family:var(--font-mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding-top:3px;min-width:84px}
+.ph{background:var(--nota-bg);color:var(--nota-ink);border:1px dashed var(--nota-line);border-radius:6px;padding:0 6px;font-family:var(--font-mono);font-size:.85rem}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media (max-width:620px){form{grid-template-columns:minmax(0,1fr)}}
+.campo{display:flex;flex-direction:column;gap:6px;min-width:0}
+.campo.full{grid-column:1/-1}
+label{font-weight:600;font-size:.92rem}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{font:inherit;font-size:1rem;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--azul);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--azul) 30%,transparent)}
+.consent{grid-column:1/-1;display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;align-items:start;font-size:.9rem;color:var(--muted)}
+.consent input{min-height:22px;width:22px;height:22px;margin:2px 0 0;accent-color:var(--verde)}
+.consent label{font-weight:400}
+.form-acoes{grid-column:1/-1;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.estado{font-size:.92rem;color:var(--muted)}
+
+/* Rodapé */
+footer{background:var(--band);color:var(--band-muted);font-size:.9rem}
+.rodape{display:flex;justify-content:space-between;gap:16px 40px;flex-wrap:wrap;padding-block:36px 96px}
+footer .logo{font-size:1.2rem}
+
+/* WhatsApp */
+.wa{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 20px 10px 16px;border-radius:999px;background:var(--verde-vivo);color:var(--on-verde);font-weight:700;text-decoration:none;box-shadow:0 10px 30px -10px rgba(3,18,26,.55)}
+.wa svg{width:24px;height:24px}
+.wa:hover{background:var(--lima)}
+</style>
+</head>
+<body style="margin:0">
+<a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="logo" href="#topo" aria-label="CVMED, início"><span class="logo-mark" aria-hidden="true"></span>CVMED</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#como-trabalhamos">Como trabalhamos</a>
+        <a href="#equipamentos">Equipamentos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#perguntas">Perguntas</a>
+        <button class="tema" type="button" id="tema" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+          <span id="tema-txt">Modo escuro</span>
+        </button>
+        <a class="btn btn-primary" href="#contacto">Pedir uma proposta</a>
+      </nav>
+    </div>
+
+    <div class="hero-grid" id="topo">
+      <div>
+        <span class="eyebrow">Equipamento de laboratório em Cabo Verde · Todas as ilhas</span>
+        <h1>Equipamentos para Laboratórios
+          <span class="roda">
+            <span aria-hidden="true" data-ilha="santiago" class="ativa">em Santiago</span>
+            <span aria-hidden="true" data-ilha="sao-vicente">em São Vicente</span>
+            <span aria-hidden="true" data-ilha="sal">no Sal</span>
+            <span aria-hidden="true" data-ilha="boa-vista">na Boa Vista</span>
+            <span aria-hidden="true" data-ilha="santo-antao">em Santo Antão</span>
+            <span aria-hidden="true" data-ilha="fogo">no Fogo</span>
+            <span aria-hidden="true" data-ilha="sao-nicolau">em São Nicolau</span>
+            <span aria-hidden="true" data-ilha="maio">no Maio</span>
+            <span aria-hidden="true" data-ilha="brava">na Brava</span>
+            <span class="final">em todas as ilhas.</span>
+          </span>
+        </h1>
+        <p class="lead">A CVMED fornece equipamento a laboratórios clínicos e hospitalares e acompanha-o durante toda a vida útil. Ajudamos a escolher, instalamos, formamos a vossa equipa e prestamos assistência técnica, com uma equipa cabo-verdiana.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contacto">Pedir uma proposta</a>
+          <a class="btn btn-ghost" href="https://wa.me/2389574394" target="_blank" rel="noopener">Falar por WhatsApp</a>
+        </div>
+        <div class="marcas"><span><b>iChroma</b> · Boditech Med</span><span><b>HUMAN</b> · HUMAN Diagnostics</span><span><b>i-STAT</b> · Abbott</span><span><b>DP-H10</b> · Dymind</span></div>
+      </div>
+
+      <figure class="mapa">
+        <svg viewBox="0 0 440 380" role="img" aria-labelledby="mapa-t">
+          <title id="mapa-t">Mapa esquemático das nove ilhas habitadas de Cabo Verde, ligadas por uma rota tracejada</title>
+          <line class="grelha" x1="0" y1="69" x2="440" y2="69"/>
+          <line class="grelha" x1="0" y1="199" x2="440" y2="199"/>
+          <line class="grelha" x1="0" y1="329" x2="440" y2="329"/>
+          <text class="grelha-txt" x="2" y="64">17°N</text>
+          <text class="grelha-txt" x="2" y="194">16°N</text>
+          <text class="grelha-txt" x="2" y="324">15°N</text>
+          <text class="grupo-txt" x="210" y="40">BARLAVENTO</text>
+          <text class="grupo-txt" x="12" y="262">SOTAVENTO</text>
+          <path class="rota" d="M76 60 Q 84 76 102 88 Q 148 92 193 121 Q 280 82 367 104 Q 392 142 381 186 Q 370 250 335 299 Q 308 316 280 318 Q 230 340 179 339 Q 156 350 137 348"/>
+          <circle class="ilha" data-ilha="santo-antao" cx="76" cy="60" r="9"/>
+          <circle class="ilha" data-ilha="sao-vicente" cx="102" cy="88" r="6.5"/>
+          <circle class="ilha" data-ilha="sao-nicolau" cx="193" cy="121" r="7.5"/>
+          <circle class="ilha" data-ilha="sal" cx="367" cy="104" r="6.5"/>
+          <circle class="ilha" data-ilha="boa-vista" cx="381" cy="186" r="8.5"/>
+          <circle class="ilha" data-ilha="maio" cx="335" cy="299" r="6.5"/>
+          <circle class="ilha grande" data-ilha="santiago" cx="280" cy="318" r="11"/>
+          <circle class="ilha" data-ilha="fogo" cx="179" cy="339" r="8"/>
+          <circle class="ilha" data-ilha="brava" cx="137" cy="348" r="5"/>
+          <text class="ilha-nome" data-ilha="santo-antao" x="92" y="56">Santo Antão</text>
+          <text class="ilha-nome" data-ilha="sao-vicente" x="114" y="92">São Vicente</text>
+          <text class="ilha-nome" data-ilha="sao-nicolau" x="193" y="147" text-anchor="middle">São Nicolau</text>
+          <text class="ilha-nome" data-ilha="sal" x="354" y="108" text-anchor="end">Sal</text>
+          <text class="ilha-nome" data-ilha="boa-vista" x="366" y="190" text-anchor="end">Boa Vista</text>
+          <text class="ilha-nome" data-ilha="maio" x="348" y="303">Maio</text>
+          <text class="ilha-nome" data-ilha="santiago" x="296" y="346">Santiago</text>
+          <text class="ilha-nome" data-ilha="fogo" x="185" y="366" text-anchor="middle">Fogo</text>
+          <text class="ilha-nome" data-ilha="brava" x="124" y="352" text-anchor="end">Brava</text>
+        </svg>
+        <figcaption>
+          <span>Nove ilhas habitadas, a mesma equipa. Conhecemos a logística entre ilhas.</span>
+          <button class="pausa" type="button" id="pausa" hidden>Pausar animação</button>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="section" aria-labelledby="problema-t">
+    <div class="wrap dois">
+      <div class="stack">
+        <span class="eyebrow">O problema</span>
+        <h2 id="problema-t">Quando um analisador avaria, o laboratório inteiro fica à espera.</h2>
+        <p class="lead">O equipamento para. O técnico tem de vir de fora e a peça demora a chegar. Entretanto, as amostras seguem para outro laboratório e há doentes que não voltam.</p>
+        <p class="lead">Muitas vezes, o apoio do fornecedor termina no dia da entrega. É a partir daí que cada paragem começa a custar.</p>
+      </div>
+      <div class="paragem" role="group" aria-label="Como evolui uma paragem típica">
+        <span class="eyebrow">Como evolui uma paragem típica</span>
+        <ol>
+          <li><span>O analisador dá erro e deixa de processar amostras.</span></li>
+          <li><span>O fornecedor demora a responder, ou o técnico está fora do país.</span></li>
+          <li><span>A peça de substituição tem de vir do estrangeiro.</span></li>
+          <li><span>As amostras são enviadas para outro laboratório.</span></li>
+          <li><span>Os resultados atrasam e alguns doentes procuram a concorrência.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="como-trabalhamos" aria-labelledby="ciclo-t">
+    <div class="wrap">
+      <div class="ciclo-head">
+        <div class="stack">
+          <span class="eyebrow">Como trabalhamos</span>
+          <h2 id="ciclo-t">Acompanhamos cada equipamento muito além da entrega.</h2>
+        </div>
+        <p class="lead">Do primeiro contacto à manutenção, a mesma equipa conhece o vosso laboratório e o vosso equipamento. Quando algo falha, sabem a quem ligar.</p>
+      </div>
+      <ol class="ciclo">
+        <li><span class="passo">01 · ESCOLHA</span><h3>Escolher o modelo certo</h3><p>Ajudamos a escolher o modelo adequado ao volume e aos testes do vosso laboratório, para investirem no que vão usar.</p></li>
+        <li><span class="passo">02 · INSTALAÇÃO</span><h3>Instalar e configurar</h3><p>Instalamos e configuramos o analisador no vosso espaço, pronto para entrar na rotina.</p></li>
+        <li><span class="passo">03 · FORMAÇÃO</span><h3>Formar a equipa</h3><p>Formamos a vossa equipa na utilização do equipamento, para que todos trabalhem com segurança e confiança.</p></li>
+        <li><span class="passo">04 · MANUTENÇÃO</span><h3>Manter a funcionar</h3><p>Fazemos a manutenção do equipamento para reduzir o risco de paragens inesperadas.</p></li>
+        <li><span class="passo">05 · ASSISTÊNCIA</span><h3>Resolver avarias</h3><p>Diagnosticamos e resolvemos avarias com uma equipa técnica cabo-verdiana, que conhece a logística entre ilhas.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="equipamentos" aria-labelledby="equip-t">
+    <div class="wrap">
+      <div class="stack" style="max-width:760px">
+        <span class="eyebrow">Equipamentos</span>
+        <h2 id="equip-t">Equipamentos de diagnóstico que nós fornecemos</h2>
+        <p class="lead">Trabalhamos com várias linhas de equipamento para laboratório clínico, cada uma pensada para um tipo de análise.</p>
+      </div>
+      <div class="equip">
+        <article class="ficha">
+          <h3>iChroma</h3>
+          <dl><dt>Fabricante</dt><dd>Boditech Med</dd><dt>Origem</dt><dd>Coreia do Sul</dd></dl>
+          <p>Analisadores de imunoensaio por fluorescência, usados para testes rápidos em laboratórios clínicos e hospitalares.</p>
+          <div class="tags"><span class="tag">Imunoensaio</span><span class="tag">Testes rápidos</span></div>
+        </article>
+        <article class="ficha">
+          <h3>HUMAN</h3>
+          <dl><dt>Fabricante</dt><dd>HUMAN Diagnostics</dd><dt>Origem</dt><dd>Alemanha</dd></dl>
+          <p>Analisadores e reagentes para diagnóstico laboratorial, incluindo analisadores de bioquímica clínica.</p>
+          <div class="tags"><span class="tag">Bioquímica clínica</span><span class="tag">Reagentes</span></div>
+        </article>
+        <article class="ficha">
+          <h3>i-STAT</h3>
+          <dl><dt>Fabricante</dt><dd>Abbott</dd><dt>Origem</dt><dd>Estados Unidos</dd></dl>
+          <p>Analisador portátil para análises ao sangue junto do doente, com cartuchos de uso único. Mede, entre outros, gases no sangue, eletrólitos e parâmetros de bioquímica.</p>
+          <div class="tags"><span class="tag">Análises portáteis</span><span class="tag">Gases no sangue</span></div>
+        </article>
+        <article class="ficha">
+          <h3>Dymind</h3>
+          <dl><dt>Fabricante</dt><dd>Dymind</dd><dt>Origem</dt><dd>China</dd></dl>
+          <p>Analisador hematológico automático para point-of-care, que faz o hemograma completo, a PCR e a SAA com um único kit de reagente de uso individual.</p>
+          <div class="tags"><span class="tag">Hematologia</span><span class="tag">Point-of-care</span></div>
+        </article>
+      </div>
+      <div class="equip-acoes">
+        <a class="btn btn-ghost" href="catalogo.html">Ver catálogo
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="notas" aria-label="Provas a completar">
+        <div class="nota"><strong>[PROVA NECESSÁRIA]</strong>Número real de equipamentos instalados e em manutenção.</div>
+        <div class="nota"><strong>[PROVA NECESSÁRIA]</strong>Depoimento de um laboratório cliente, com autorização escrita.</div>
+        <div class="nota"><strong>[PROVA NECESSÁRIA]</strong>Certificação ou formação técnica do fabricante, com fonte.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="clientes" aria-labelledby="clientes-t">
+    <div class="wrap">
+      <div class="stack" style="max-width:760px">
+        <span class="eyebrow">Clientes</span>
+        <h2 id="clientes-t">Laboratórios e hospitais que acompanhamos.</h2>
+        <p class="lead">Laboratórios clínicos e unidades de saúde em Cabo Verde que trabalham com equipamento e assistência técnica da CVMED.</p>
+      </div>
+      <!--
+        COMO ADICIONAR UM CLIENTE
+        1. Coloquem o ficheiro do logótipo na pasta "clientes" do site (PNG ou SVG, de preferência quadrado).
+        2. Copiem este modelo para dentro da lista, um por cliente:
+
+        <li class="cliente">
+          <img src="clientes/nome-do-ficheiro.png" alt="Logótipo de NOME DO CLIENTE" width="300" height="300" loading="lazy">
+          <span class="nome">NOME DO CLIENTE</span>
+        </li>
+      -->
+      <ul class="clientes">
+        <li class="cliente"><img src="clientes/HUAN.png" alt="Logótipo do Hospital Universitário Agostinho Neto" width="300" height="300" loading="lazy"><span class="nome">Hospital Universitário Agostinho Neto</span></li>
+        <li class="cliente"><img src="clientes/HBS.png" alt="Logótipo do Ministério da Saúde de Cabo Verde e do Hospital Baptista de Sousa" width="300" height="300" loading="lazy"><span class="nome">Hospital Baptista de Sousa</span></li>
+        <li class="cliente"><img src="clientes/PoliclinicaSantiago.png" alt="Logótipo da Policlínica Santiago" width="300" height="300" loading="lazy"><span class="nome">Policlínica Santiago</span></li>
+        <li class="cliente"><img src="clientes/MediCentro.png" alt="Logótipo da MediCentro, clínica de especialidades" width="300" height="300" loading="lazy"><span class="nome">MediCentro</span></li>
+        <li class="cliente"><img src="clientes/Multimedica.png" alt="Logótipo da Multimédica" width="300" height="300" loading="lazy"><span class="nome">Multimédica</span></li>
+        <li class="cliente"><img src="clientes/CardioMed.png" alt="Logótipo da CardioMed" width="300" height="300" loading="lazy"><span class="nome">CardioMed</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="oferta-t">
+    <div class="wrap dois">
+      <div>
+        <span class="eyebrow">Serviços</span>
+        <h2 id="oferta-t" style="margin-top:20px">Os serviços que acompanham o vosso equipamento.</h2>
+        <ul class="inclui">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Apoio na escolha do modelo adequado ao volume e aos testes do laboratório</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Instalação e configuração do analisador</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Formação da equipa na utilização do equipamento</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Manutenção do equipamento</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Diagnóstico e resolução de avarias</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Uma equipa técnica cabo-verdiana, em todas as ilhas</span></li>
+        </ul>
+        <p class="condicoes">As condições de cada serviço ficam definidas na proposta para o vosso laboratório.</p>
+      </div>
+      <aside class="conversa" aria-labelledby="conversa-t">
+        <h3 id="conversa-t">Comecem por uma conversa.</h3>
+        <p>Digam-nos que testes fazem hoje e quais gostariam de passar a fazer no vosso laboratório, sem enviar amostras para fora. Preparamos uma proposta à medida do vosso volume de trabalho.</p>
+        <a class="btn btn-primary" href="#contacto">Pedir uma proposta</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="perguntas" aria-labelledby="faq-t">
+    <div class="wrap faq">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2 id="faq-t" style="margin-top:20px">O que os laboratórios nos perguntam antes de decidir.</h2>
+      <details>
+        <summary>Como funciona o acompanhamento depois da compra?</summary>
+        <p>Acompanhamos o equipamento desde a escolha até à manutenção, com uma equipa cabo-verdiana. A mesma equipa trata da instalação, da formação e da assistência técnica, durante toda a vida útil do equipamento. As condições de cada serviço ficam definidas na proposta.</p>
+      </details>
+      <details>
+        <summary>A assistência técnica depende de técnicos vindos de fora?</summary>
+        <p>A nossa equipa técnica é cabo-verdiana e conhece a logística entre ilhas. É a mesma equipa que instala, forma e acompanha o equipamento quando surge uma avaria.</p>
+      </details>
+      <details>
+        <summary>Equipamento com apoio técnico não fica caro demais para um laboratório pequeno?</summary>
+        <p>Ajudamos a escolher o modelo adequado ao volume e aos testes que fazem, para não investirem em capacidade que não vão usar. A proposta é preparada a partir das necessidades reais do vosso laboratório.</p>
+      </details>
+      <details>
+        <summary>Que equipamentos acompanham?</summary>
+        <p>Analisadores iChroma, da Boditech Med (Coreia do Sul), para imunoensaio por fluorescência e testes rápidos; equipamentos HUMAN, da HUMAN Diagnostics (Alemanha), incluindo analisadores de bioquímica clínica; analisadores portáteis i-STAT, da Abbott (Estados Unidos), para análises ao sangue junto do doente; e o analisador hematológico Dymind DP-H10, da Dymind (China), para hemograma, PCR e SAA em point-of-care. Vejam todos os modelos no <a href="catalogo.html">catálogo</a>.</p>
+      </details>
+      <details>
+        <summary>Fazem formação da equipa?</summary>
+        <p>Sim. Formamos a vossa equipa na utilização do equipamento, a par da instalação, da manutenção e da assistência técnica. A proposta indica o que fica incluído no vosso caso.</p>
+      </details>
+      <details>
+        <summary>Em que ilhas trabalham?</summary>
+        <p>Em todas as ilhas de Cabo Verde, de Santo Antão à Brava.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section contacto" id="contacto" aria-labelledby="contacto-t">
+    <div class="wrap contacto-grid">
+      <div class="stack">
+        <span class="eyebrow">Contacto</span>
+        <h2 id="contacto-t">Peçam uma proposta para o vosso laboratório.</h2>
+        <p class="lead">Contem-nos como trabalha o vosso laboratório e que testes precisam. A nossa equipa responde com uma proposta adaptada.</p>
+        <div class="canais">
+          <div class="canal"><span>Telefone</span><div><a href="tel:+2389574394">+238 957 43 94</a> · também por WhatsApp</div></div>
+          <div class="canal"><span>E-mail</span><div><a href="mailto:geral@cvmed.cv">geral@cvmed.cv</a></div></div>
+          <div class="canal"><span>Site</span><div>cvmed.cv</div></div>
+        </div>
+      </div>
+
+      <form id="form-contacto" novalidate>
+        <div class="campo"><label for="nome">Nome</label><input id="nome" name="nome" type="text" autocomplete="name" required></div>
+        <div class="campo"><label for="lab">Laboratório ou instituição</label><input id="lab" name="laboratorio" type="text" autocomplete="organization" required></div>
+        <div class="campo"><label for="tel">Telefone</label><input id="tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+        <div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div class="campo"><label for="ilha">Ilha</label>
+          <select id="ilha" name="ilha" required>
+            <option value="">Escolher ilha</option>
+            <option>Santiago</option><option>São Vicente</option><option>Sal</option><option>Boa Vista</option><option>Santo Antão</option><option>São Nicolau</option><option>Maio</option><option>Fogo</option><option>Brava</option>
+          </select>
+        </div>
+        <div class="campo"><label for="interesse">Interesse</label>
+          <select id="interesse" name="interesse">
+            <option>Ajuda para escolher o equipamento</option>
+            <optgroup label="Imunoensaio"><option>ichroma II</option><option>AFIAS-6</option></optgroup>
+            <optgroup label="Hematologia"><option>HumaCount 30TS</option><option>Dymind DP-H10</option></optgroup>
+            <optgroup label="Bioquímica clínica"><option>HumaStar 200</option></optgroup>
+            <optgroup label="Coagulação"><option>HumaClot Junior</option></optgroup>
+            <optgroup label="Análises portáteis"><option>i-STAT 1</option></optgroup>
+            <optgroup label="Outros"><option>Equipamento de apoio laboratorial</option><option>Reagentes HUMAN</option></optgroup>
+            <option>Assistência técnica e manutenção</option>
+          </select>
+        </div>
+        <div class="campo full"><label for="msg">Mensagem <small>(opcional)</small></label><textarea id="msg" name="mensagem" placeholder="Que testes fazem hoje e quais gostariam de fazer?"></textarea></div>
+        <div class="consent"><input id="consent" name="consentimento" type="checkbox" required><label for="consent">Autorizo a CVMED a usar estes dados apenas para responder a este pedido.</label></div>
+        <div class="form-acoes">
+          <button class="btn btn-primary" type="submit">Pedir uma proposta</button>
+          <p class="estado" id="estado" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap rodape">
+    <div class="stack" style="gap:10px;max-width:440px">
+      <a class="logo" href="#topo"><span class="logo-mark" aria-hidden="true"></span>CVMED</a>
+      <p>Equipamento, instalação, formação e assistência técnica para laboratórios clínicos e hospitalares em Cabo Verde.</p>
+    </div>
+    <div class="stack" style="gap:6px">
+      <span>cvmed.cv</span>
+      <span>© <span id="ano">2026</span> CVMED</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/2389574394" target="_blank" rel="noopener" aria-label="Falar com a CVMED por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5z"/></svg>
+  WhatsApp
+</a>
+
+<script>
+  (function(){
+    var ano=document.getElementById('ano'); if(ano) ano.textContent=new Date().getFullYear();
+    var raiz=document.documentElement, btn=document.getElementById('tema'), txt=document.getElementById('tema-txt');
+    function aplicar(escuro){
+      raiz.classList.toggle('tema-escuro',escuro);
+      btn.setAttribute('aria-pressed',escuro?'true':'false');
+      txt.textContent=escuro?'Modo claro':'Modo escuro';
+    }
+    var guardado=null; try{guardado=localStorage.getItem('cvmed-tema');}catch(e){}
+    aplicar(guardado==='escuro');
+    btn.addEventListener('click',function(){
+      var escuro=!raiz.classList.contains('tema-escuro');
+      aplicar(escuro);
+      try{localStorage.setItem('cvmed-tema',escuro?'escuro':'claro');}catch(e){}
+    });
+    /* Título: o nome da ilha roda uma só volta, acende o ponto no mapa e pára em "todas as ilhas".
+       Sem a classe roda-on (movimento reduzido) não há animação e fica só a frase final. */
+    var roda=document.querySelector('.roda'), mapa=document.querySelector('.mapa'), pausa=document.getElementById('pausa');
+    if(roda&&raiz.classList.contains('roda-on')){
+      var frases=[].slice.call(roda.children), atual=0, timer=null, parado=false;
+      var marcar=function(n){
+        var ilha=frases[n].getAttribute('data-ilha');
+        frases.forEach(function(f,k){f.classList.toggle('ativa',k===n);if(k<n)f.classList.add('saiu');});
+        [].forEach.call(mapa.querySelectorAll('[data-ilha]'),function(el){
+          var k=el.getAttribute('data-ilha');
+          if(!ilha||k===ilha)el.classList.add('acesa');
+          el.classList.toggle('atual',k===ilha);
+        });
+        if(!ilha){mapa.classList.add('completo');pausa.hidden=true;}
+      };
+      var seguir=function(){
+        clearTimeout(timer);
+        if(parado||document.hidden||atual>=frases.length-1)return;
+        timer=setTimeout(function(){marcar(++atual);seguir();},1500);
+      };
+      marcar(0);
+      pausa.hidden=false;
+      seguir();
+      pausa.addEventListener('click',function(){
+        parado=!parado;
+        pausa.textContent=parado?'Retomar animação':'Pausar animação';
+        if(parado)clearTimeout(timer);else seguir();
+      });
+      /* Com o separador em segundo plano, a volta espera pelo visitante. */
+      document.addEventListener('visibilitychange',function(){if(document.hidden)clearTimeout(timer);else seguir();});
+    }
+    var form=document.getElementById('form-contacto');
+    var estado=document.getElementById('estado');
+    /* Pedido vindo do catálogo (?interesse=...): deixa o interesse já escolhido no formulário. */
+    try{
+      var pedido=new URLSearchParams(location.search).get('interesse'), interesse=document.getElementById('interesse');
+      if(pedido)[].forEach.call(interesse.options,function(o){if(o.text===pedido)interesse.value=o.value;});
+    }catch(e){}
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var invalido=form.querySelector(':invalid');
+      if(invalido){
+        estado.textContent='Falta preencher um campo obrigatório: '+(form.querySelector('label[for="'+invalido.id+'"]')||{}).textContent+'.';
+        invalido.focus();
+        return;
+      }
+      /* INTEGRAÇÃO: enviar os dados para o endpoint do site (por exemplo, /contacto.php) */
+      estado.textContent='Pré-visualização: o formulário está pronto, mas ainda não está ligado ao envio.';
+    });
+  })();
+</script>
+</body>
+</html>
